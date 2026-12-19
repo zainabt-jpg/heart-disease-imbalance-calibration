@@ -1,0 +1,18 @@
+strategy,centre_a,centre_b,kendall_tau
+none,Cleveland,Hungarian,0.256
+none,Cleveland,Switzerland,0.294
+none,Cleveland,VA Long Beach,0.0
+none,Hungarian,Switzerland,0.187
+none,Hungarian,VA Long Beach,0.333
+none,Switzerland,VA Long Beach,0.24
+smote,Cleveland,Hungarian,0.256
+smote,Cleveland,Switzerland,0.301
+smote,Cleveland,VA Long Beach,-0.142
+smote,Hungarian,Switzerland,0.222
+smote,Hungarian,VA Long Beach,0.219
+smote,Switzerland,VA Long Beach,0.158
+none_vs_smote,Cleveland,Cleveland,0.949
+none_vs_smote,Hungarian,Hungarian,0.897
+none_vs_smote,Switzerland,Switzerland,0.789
+none_vs_smote,VA Long Beach,VA Long Beach,0.426
+none_vs_smote,Pooled,Pooled,0.872
