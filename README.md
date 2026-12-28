@@ -2,7 +2,7 @@
 
 Code, data and results for the manuscript:
 
-> Al-Ars ZT. *Does Class-Imbalance Correction Help Heart Disease Prediction? A Leakage-Free, Multi-Centre Evaluation of Discrimination, Calibration and Transportability.* (manuscript submitted for publication)
+> Al-Ars ZT. *Adjust the Threshold, Not the Data: Class Imbalance and Transportability in Heart Disease Prediction.* (manuscript submitted for publication)
 
 The study compares no correction, threshold moving, class weights, random over- and undersampling, SMOTE and ADASYN for logistic regression, random forest, XGBoost and LightGBM on the four centres of the UCI Heart Disease data (Cleveland, Hungarian, Switzerland, VA Long Beach; 920 patients). All preprocessing and resampling are fitted inside training folds, and hyperparameters are tuned in an inner cross-validation loop.
 
@@ -17,6 +17,7 @@ The study compares no correction, threshold moving, class weights, random over- 
 | `data/` | Processed UCI Heart Disease files for the four centres (Janosi et al., 1989; doi:10.24432/C52P4X), licensed CC BY 4.0. |
 | `results/` | Tables (CSV) and figures (PDF, SVG, PNG) as reported in the paper. |
 | `results/raw/` | Per-fold metrics and out-of-fold predictions produced by `heart_experiments.py`. |
+| `extension/` | Replication in BRFSS 2023 (420,580 US adults), prevalence adjustment, local updating, a "check, then update" rule tested on BRFSS 2021 and NHANES, and threshold transport, with pre-specified analysis plans. See `extension/README.md`. |
 
 ## Reproduce
 

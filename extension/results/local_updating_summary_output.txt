@@ -1,0 +1,72 @@
+== UCI
+LGBM n= 25 | U0 |citl| 0.97 auc 0.789
+    U1: ll-win 75% citl-win 100% |citl| 0.464 auc 0.789
+    U2: ll-win 75% citl-win 100% |citl| 0.426 auc 0.779
+    U4: ll-win 75% citl-win 100% |citl| 0.318 auc 0.789
+    U3: ll-win 75% citl-win 100% |citl| 0.500 auc 0.739
+LGBM n= 50 | U0 |citl| 0.978 auc 0.788
+    U1: ll-win 50% citl-win 100% |citl| 0.377 auc 0.788
+    U2: ll-win 50% citl-win 100% |citl| 0.308 auc 0.779
+    U4: ll-win 75% citl-win 100% |citl| 0.303 auc 0.788
+    U3: ll-win 75% citl-win 100% |citl| 0.350 auc 0.760
+LGBM n= 100 | U0 |citl| 0.893 auc 0.852
+    U1: ll-win 33% citl-win 100% |citl| 0.240 auc 0.852
+    U2: ll-win 33% citl-win 100% |citl| 0.236 auc 0.852
+    U4: ll-win 33% citl-win 100% |citl| 0.203 auc 0.852
+    U3: ll-win 100% citl-win 100% |citl| 0.262 auc 0.896
+LR n= 25 | U0 |citl| 0.894 auc 0.807
+    U1: ll-win 75% citl-win 75% |citl| 0.427 auc 0.807
+    U2: ll-win 75% citl-win 75% |citl| 0.526 auc 0.798
+    U4: ll-win 50% citl-win 50% |citl| 0.806 auc 0.807
+    U3: ll-win 25% citl-win 75% |citl| 0.485 auc 0.739
+LR n= 50 | U0 |citl| 0.881 auc 0.804
+    U1: ll-win 75% citl-win 75% |citl| 0.338 auc 0.804
+    U2: ll-win 100% citl-win 75% |citl| 0.306 auc 0.801
+    U4: ll-win 50% citl-win 50% |citl| 0.746 auc 0.804
+    U3: ll-win 50% citl-win 75% |citl| 0.350 auc 0.765
+LR n= 100 | U0 |citl| 0.8 auc 0.893
+    U1: ll-win 67% citl-win 67% |citl| 0.235 auc 0.893
+    U2: ll-win 100% citl-win 100% |citl| 0.254 auc 0.893
+    U4: ll-win 33% citl-win 33% |citl| 0.829 auc 0.893
+    U3: ll-win 67% citl-win 67% |citl| 0.270 auc 0.894
+== BRFSS
+LGBM n= 50 | U0 |citl| 0.066 auc 0.845
+    U1: ll-win 2% citl-win 2% |citl| 0.387 auc 0.845
+    U2: ll-win 0% citl-win 2% |citl| 0.426 auc 0.845
+    U4: ll-win 2% citl-win 2% |citl| 0.351 auc 0.845
+    U3: ll-win 0% citl-win 0% |citl| 0.494 auc 0.686
+LGBM n= 100 | U0 |citl| 0.063 auc 0.845
+    U1: ll-win 2% citl-win 2% |citl| 0.273 auc 0.845
+    U2: ll-win 0% citl-win 2% |citl| 0.282 auc 0.845
+    U4: ll-win 2% citl-win 2% |citl| 0.271 auc 0.845
+    U3: ll-win 0% citl-win 2% |citl| 0.351 auc 0.717
+LGBM n= 200 | U0 |citl| 0.064 auc 0.845
+    U1: ll-win 2% citl-win 4% |citl| 0.197 auc 0.845
+    U2: ll-win 2% citl-win 4% |citl| 0.201 auc 0.845
+    U4: ll-win 2% citl-win 6% |citl| 0.207 auc 0.845
+    U3: ll-win 0% citl-win 4% |citl| 0.240 auc 0.747
+LGBM n= 500 | U0 |citl| 0.071 auc 0.846
+    U1: ll-win 14% citl-win 16% |citl| 0.134 auc 0.846
+    U2: ll-win 2% citl-win 16% |citl| 0.135 auc 0.846
+    U4: ll-win 6% citl-win 10% |citl| 0.149 auc 0.846
+    U3: ll-win 0% citl-win 8% |citl| 0.146 auc 0.784
+LR n= 50 | U0 |citl| 0.068 auc 0.844
+    U1: ll-win 0% citl-win 0% |citl| 0.365 auc 0.844
+    U2: ll-win 0% citl-win 0% |citl| 0.397 auc 0.844
+    U4: ll-win 2% citl-win 2% |citl| 0.352 auc 0.844
+    U3: ll-win 0% citl-win 0% |citl| 0.465 auc 0.685
+LR n= 100 | U0 |citl| 0.067 auc 0.845
+    U1: ll-win 2% citl-win 2% |citl| 0.283 auc 0.845
+    U2: ll-win 0% citl-win 2% |citl| 0.295 auc 0.845
+    U4: ll-win 2% citl-win 2% |citl| 0.280 auc 0.845
+    U3: ll-win 0% citl-win 2% |citl| 0.340 auc 0.717
+LR n= 200 | U0 |citl| 0.068 auc 0.844
+    U1: ll-win 8% citl-win 10% |citl| 0.197 auc 0.844
+    U2: ll-win 2% citl-win 8% |citl| 0.200 auc 0.844
+    U4: ll-win 4% citl-win 4% |citl| 0.208 auc 0.844
+    U3: ll-win 0% citl-win 4% |citl| 0.232 auc 0.745
+LR n= 500 | U0 |citl| 0.066 auc 0.846
+    U1: ll-win 12% citl-win 22% |citl| 0.127 auc 0.846
+    U2: ll-win 4% citl-win 18% |citl| 0.128 auc 0.846
+    U4: ll-win 8% citl-win 12% |citl| 0.164 auc 0.846
+    U3: ll-win 0% citl-win 18% |citl| 0.145 auc 0.785
