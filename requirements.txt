@@ -8,3 +8,5 @@ matplotlib==3.11.2
 joblib
 lightgbm==4.7.0
 shap==0.54.1
+pyreadstat
+statsmodels

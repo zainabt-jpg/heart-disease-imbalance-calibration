@@ -1,0 +1,28 @@
+49 states
+                  auc    citl   slope      ll
+model strat                                  
+LGBM  none     0.8455  0.0151  0.9974  0.2257
+      smote    0.8347 -0.5696  0.9192  0.2399
+      under    0.8424 -2.3979  0.9715  0.4994
+      weights  0.8448 -2.3290  1.0020  0.4829
+LR    none     0.8450  0.0150  1.0047  0.2258
+      smote    0.8425 -2.4104  0.8629  0.4917
+      under    0.8452 -2.4097  0.9255  0.4948
+      weights  0.8450 -2.4059  0.9332  0.4948
+LGBM smote dAUC median -0.0103 max|d| 0.0178
+LGBM under dAUC median -0.0025 max|d| 0.0066
+LGBM weights dAUC median -0.0002 max|d| 0.0026
+LR smote dAUC median -0.0034 max|d| 0.0071
+LR under dAUC median 0.0001 max|d| 0.0016
+LR weights dAUC median 0.0004 max|d| 0.0012
+B1_oracle LR citl better % 22.4 ll better % 22.4 both % 22.4 median dLL -0.00031 median|citl| raw->new 0.065 0.114
+B1_oracle LGBM citl better % 26.5 ll better % 26.5 both % 26.5 median dLL -0.00031 median|citl| raw->new 0.064 0.113
+B2_EM LR citl better % 4.1 ll better % 4.1 both % 4.1 median dLL -0.01359 median|citl| raw->new 0.065 0.715
+B2_EM LGBM citl better % 6.1 ll better % 6.1 both % 6.1 median dLL -0.01597 median|citl| raw->new 0.064 0.734
+undo LR weights |citl| raw 2.406 undo 2.406
+undo LGBM weights |citl| raw 2.329 undo 2.334
+undo LR under |citl| raw 2.41 undo 0.07
+undo LGBM under |citl| raw 2.398 undo 0.066
+undo LR smote |citl| raw 2.41 undo 0.067
+undo LGBM smote |citl| raw 0.57 undo 1.821
+corr citl~logit prev 0.766 range citl -0.501 0.207
